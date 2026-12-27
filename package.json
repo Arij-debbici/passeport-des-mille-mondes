@@ -1,0 +1,22 @@
+{
+  "name": "passeport-des-mille-mondes",
+  "productName": "Passeport des Mille Mondes",
+  "version": "1.0.0",
+  "description": "Jeu éducatif pour enfants : un tour du monde en montgolfière pour reconnaître 40 monuments célèbres et situer leur pays.",
+  "author": "Passeport des Mille Mondes",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "d3-geo": "3.1.1",
+    "express": "4.21.2",
+    "gsap": "3.13.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

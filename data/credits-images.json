@@ -1,0 +1,282 @@
+{
+  "eiffel": {
+    "image": "/images/eiffel.jpg",
+    "fichier": "Tour_Eiffel_Wikimedia_Commons.jpg",
+    "auteur": "Benh LIEU SONG",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
+  },
+  "liberte": {
+    "image": "/images/liberte.jpg",
+    "fichier": "Statue_of_Liberty,_statue,_Liberty_Island,_New_York.jpg",
+    "auteur": "Christian David",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_statue,_Liberty_Island,_New_York.jpg"
+  },
+  "taj": {
+    "image": "/images/taj.jpg",
+    "fichier": "Taj_Mahal,_Agra,_India_edit3.jpg",
+    "auteur": "Taj_Mahal,_Agra,_India_edit2.jpg: Yann; edited by King of Hearts derivative work: Jbarta (talk)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg"
+  },
+  "himeji": {
+    "image": "/images/himeji.jpg",
+    "fichier": "Himeji_castle_in_may_2015.jpg",
+    "auteur": "Nikos Kitsakis",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
+  },
+  "moai": {
+    "image": "/images/moai.jpg",
+    "fichier": "Ahu_Tongariki.jpg",
+    "auteur": "Rivi",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki.jpg"
+  },
+  "parthenon": {
+    "image": "/images/parthenon.jpg",
+    "fichier": "The_Parthenon_in_Athens.jpg",
+    "auteur": "Steve Swayne",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+  },
+  "pyramides": {
+    "image": "/images/pyramides.jpg",
+    "fichier": "All_Gizah_Pyramids.jpg",
+    "auteur": "Ricardo Liberato",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
+  },
+  "muraille": {
+    "image": "/images/muraille.jpg",
+    "fichier": "Great_Wall_of_China_July_2006.JPG",
+    "auteur": "Velatrix",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG"
+  },
+  "colisee": {
+    "image": "/images/colisee.jpg",
+    "fichier": "Colosseo_2020.jpg",
+    "auteur": "FeaturedPics",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+  },
+  "bigben": {
+    "image": "/images/bigben.jpg",
+    "fichier": "Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+    "auteur": "Christian David",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
+  },
+  "sydney": {
+    "image": "/images/sydney.jpg",
+    "fichier": "Sydney_Opera_House_from_Circular_Quay,_2023,_10.jpg",
+    "auteur": "Kgbo",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_from_Circular_Quay,_2023,_10.jpg"
+  },
+  "sagrada": {
+    "image": "/images/sagrada.jpg",
+    "fichier": "SF_maig_2026.jpg",
+    "auteur": "Canaan",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SF_maig_2026.jpg"
+  },
+  "chichen": {
+    "image": "/images/chichen.jpg",
+    "fichier": "El_Castillo_Stitch_2008_Edit_1.jpg",
+    "auteur": "Fcb981",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Castillo_Stitch_2008_Edit_1.jpg"
+  },
+  "basile": {
+    "image": "/images/basile.jpg",
+    "fichier": "Moscow_05-2012_StBasilCathedral.jpg",
+    "auteur": "A.Savin",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_StBasilCathedral.jpg"
+  },
+  "burj": {
+    "image": "/images/burj.jpg",
+    "fichier": "Dubai,_United_Arab_Emirates_(Unsplash_suv4vuJsH6g).jpg",
+    "auteur": "Caleb Whiting",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dubai,_United_Arab_Emirates_(Unsplash_suv4vuJsH6g).jpg"
+  },
+  "cn": {
+    "image": "/images/cn.jpg",
+    "fichier": "Toronto_-_ON_-_Toronto_Harbourfront7.jpg",
+    "auteur": "Wladyslaw",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Toronto_Harbourfront7.jpg"
+  },
+  "angkor": {
+    "image": "/images/angkor.jpg",
+    "fichier": "Angkor_wat_2025_reflet.jpg",
+    "auteur": "Ambralina",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_wat_2025_reflet.jpg"
+  },
+  "djenne": {
+    "image": "/images/djenne.jpg",
+    "fichier": "Great_Mosque_of_Djenné_1.jpg",
+    "auteur": "Andy Gilham",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Djenn%C3%A9_1.jpg"
+  },
+  "brandebourg": {
+    "image": "/images/brandebourg.jpg",
+    "fichier": "Berlin_-_0266_-_16052015_-_Brandenburger_Tor.jpg",
+    "auteur": "Pierre-Selim Huard",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_-_0266_-_16052015_-_Brandenburger_Tor.jpg"
+  },
+  "christ": {
+    "image": "/images/christ.jpg",
+    "fichier": "Christ_the_Redeemer_-_Cristo_Redentor.jpg",
+    "auteur": "Arne Müseler",
+    "licence": "CC BY-SA 3.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+  },
+  "montsaintmichel": {
+    "image": "/images/montsaintmichel.jpg",
+    "fichier": "Mont_St_Michel_in_the_afternoon.jpg",
+    "auteur": "Lynx1211",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mont_St_Michel_in_the_afternoon.jpg"
+  },
+  "petra": {
+    "image": "/images/petra.jpg",
+    "fichier": "Al-Khazneh,_Petra,_Jordan.jpg",
+    "auteur": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Al-Khazneh,_Petra,_Jordan.jpg"
+  },
+  "machupicchu": {
+    "image": "/images/machupicchu.jpg",
+    "fichier": "Machu_Picchu,_2023_(012).jpg",
+    "auteur": "Draceane",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+  },
+  "fuji": {
+    "image": "/images/fuji.jpg",
+    "fichier": "Fuji_Kawaguchi_357.JPG",
+    "auteur": "Marion & Christoph Aistleitner",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuji_Kawaguchi_357.JPG"
+  },
+  "burjalarab": {
+    "image": "/images/burjalarab.jpg",
+    "fichier": "A_burjalrab_green_view.jpg",
+    "auteur": "Afk2007",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_burjalrab_green_view.jpg"
+  },
+  "neuschwanstein": {
+    "image": "/images/neuschwanstein.jpg",
+    "fichier": "Schloss_Neuschwanstein_(45_mm).jpg",
+    "auteur": "AuHaidhausen",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+  },
+  "versailles": {
+    "image": "/images/versailles.jpg",
+    "fichier": "Vue_aérienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+    "auteur": "ToucanWings",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg"
+  },
+  "lindos": {
+    "image": "/images/lindos.jpg",
+    "fichier": "20210826-Lindos-DJI_0205.jpg",
+    "auteur": "Thomas Berwing",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20210826-Lindos-DJI_0205.jpg"
+  },
+  "kilimandjaro": {
+    "image": "/images/kilimandjaro.jpg",
+    "fichier": "Kilimanjaro_from_Amboseli.jpg",
+    "auteur": "Sergey Pesterev",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
+  },
+  "niagara": {
+    "image": "/images/niagara.jpg",
+    "fichier": "3Falls_Niagara.jpg",
+    "auteur": "Saffron Blaze",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg"
+  },
+  "rushmore": {
+    "image": "/images/rushmore.jpg",
+    "fichier": "Mount_Rushmore_detail_view_(100MP).jpg",
+    "auteur": "Thomas Wolf",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_(100MP).jpg"
+  },
+  "goldengate": {
+    "image": "/images/goldengate.jpg",
+    "fichier": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+    "auteur": "Frank Schulenburg",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+  },
+  "potala": {
+    "image": "/images/potala.jpg",
+    "fichier": "Potala_Palace,_August_2009.jpg",
+    "auteur": "Antoine Taveneaux",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Potala_Palace,_August_2009.jpg"
+  },
+  "templedor": {
+    "image": "/images/templedor.jpg",
+    "fichier": "Hamandir_Sahib_(Golden_Temple).jpg",
+    "auteur": "Oleg Yunakov",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamandir_Sahib_(Golden_Temple).jpg"
+  },
+  "marinabay": {
+    "image": "/images/marinabay.jpg",
+    "fichier": "Marina_Bay_Sands_Hotel_3_(31345110894).jpg",
+    "auteur": "Tony Hisgett",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_Hotel_3_(31345110894).jpg"
+  },
+  "teotihuacan": {
+    "image": "/images/teotihuacan.jpg",
+    "fichier": "2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pirámide_del_Sol.jpg",
+    "auteur": "Burkhard Mücke",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg"
+  },
+  "skellig": {
+    "image": "/images/skellig.jpg",
+    "fichier": "Skellig_Michael_by_Maureen_(1).jpg",
+    "auteur": "Maureen",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Skellig_Michael_by_Maureen_(1).jpg"
+  },
+  "topkapi": {
+    "image": "/images/topkapi.jpg",
+    "fichier": "Topkapı_-_01.jpg",
+    "auteur": "Carlos Delgado",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg"
+  },
+  "saintpierre": {
+    "image": "/images/saintpierre.jpg",
+    "fichier": "Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+    "auteur": "Alvesgaspar",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+  },
+  "aitbenhaddou": {
+    "image": "/images/aitbenhaddou.jpg",
+    "fichier": "Ksar_Aït_Benhaddou,_Marocco_(أيت_بن_حدو،_المغرب,_ⴰⵢⵜ_ⵃⴰⴷⴷⵓ).jpg",
+    "auteur": "Petar Milošević",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%80%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg"
+  }
+}

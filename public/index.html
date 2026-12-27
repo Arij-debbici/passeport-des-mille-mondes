@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Le Passeport des Mille Mondes — Jeu de géographie pour enfants</title>
+  <meta name="description" content="Un tour du monde en montgolfière pour reconnaître 40 monuments célèbres et situer leur pays. Jeu éducatif gratuit pour les enfants de 6 ans et plus.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-30 -48 60 76'%3E%3Cpath d='M0 -44C-22 -44 -27 -20 -15 -6L-7 5H7L15 -6C27 -20 22 -44 0 -44Z' fill='%23c8402f'/%3E%3Cpath d='M0 -44C-9 -42 -10 -18 -4 5H4C10 -18 9 -42 0 -44Z' fill='%23f2b441'/%3E%3Crect x='-7' y='12' width='14' height='11' rx='2' fill='%238b5e3c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/polices.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <canvas id="ciel" aria-hidden="true"></canvas>
+
+  <div class="app home-app">
+    <header class="entete">
+      <div class="brand-lockup">
+        <svg class="brand-logo" viewBox="-32 -50 64 80" aria-hidden="true">
+          <path d="M0 -46C-23 -46 -28 -20 -16 -6L-7 6H7L16 -6C28 -20 23 -46 0 -46Z" fill="#c8402f"/>
+          <path d="M0 -46C-10 -44 -11 -18 -4 6H4C11 -18 10 -44 0 -46Z" fill="#f2b441"/>
+          <path d="M-7 6L-6 15M7 6L6 15" stroke="#f8eedb" stroke-width="1.8"/>
+          <rect x="-8" y="14" width="16" height="11" rx="2" fill="#8b5e3c"/>
+        </svg>
+        <div>
+          <h1>Le Passeport <span>des Mille Mondes</span></h1>
+          <p>Jeu éducatif de géographie en ligne pour les enfants dès 6 ans.</p>
+        </div>
+      </div>
+      <div class="home-badge-wrap">
+        <span class="home-badge"><strong id="nb-destinations-hero">40</strong> destinations</span>
+      </div>
+    </header>
+
+    <main class="home-main">
+      <!-- Bannière principale -->
+      <section class="carte home-hero" aria-labelledby="hero-titre">
+        <div class="home-hero-grid">
+          <div class="home-hero-copy">
+            <p class="surtitre"><span>Tour du monde en montgolfière</span><span>6 escales par voyage</span></p>
+            <h2 id="hero-titre">Reconnais les monuments du monde et remplis ton passeport !</h2>
+            <p class="home-intro">
+              Embarque dans ta montgolfière pour survoler les continents, observer la silhouette d'un monument mystère,
+              trouver son nom et collectionner de vrais tampons colorés dans ton passeport de voyageur.
+            </p>
+            <div class="home-cta-row">
+              <a class="btn btn-jouer" id="btn-jouer-maintenant" href="/jeu">JOUER MAINTENANT</a>
+              <span class="home-chip">Gratuit · Sans téléchargement</span>
+            </div>
+            <ul class="home-stats" aria-label="Points forts du jeu">
+              <li><strong id="nb-destinations-stat">40</strong> monuments célèbres</li>
+              <li><strong>6</strong> étapes tirées au hasard</li>
+              <li><strong>100 %</strong> en français (6–12 ans)</li>
+            </ul>
+          </div>
+
+          <div class="home-hero-art" aria-hidden="true">
+            <div class="home-sky-card">
+              <svg class="grand-ballon" viewBox="-40 -60 80 100">
+                <path d="M0 -56C-30 -56 -36 -24 -20 -6L-9 8H9L20 -6C36 -24 30 -56 0 -56Z" fill="#c8402f"/>
+                <path d="M0 -56C-12 -54 -13 -22 -5 8H5C13 -22 12 -54 0 -56Z" fill="#f2b441"/>
+                <path d="M-9 8L-8 20M9 8L8 20" stroke="#2b2340" stroke-width="2"/>
+                <rect x="-10" y="19" width="20" height="14" rx="3" fill="#8b5e3c"/>
+              </svg>
+              <div class="home-mini-stamps" id="hero-stamps"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comment jouer -->
+      <section class="carte home-section" aria-labelledby="titre-regles">
+        <p class="surtitre"><span>Comment jouer ?</span><span>Simple et amusant</span></p>
+        <h2 id="titre-regles">Quatre étapes pour faire le tour du monde</h2>
+        <div class="home-steps">
+          <article class="home-step">
+            <span class="step-num">1</span>
+            <h3>Envole-toi sur la carte</h3>
+            <p>La montgolfière trace sa route au-dessus des océans et des continents vers une nouvelle escale.</p>
+          </article>
+          <article class="home-step">
+            <span class="step-num">2</span>
+            <h3>Observe la silhouette</h3>
+            <p>Le monument apparaît en ombre chinoise. Choisis son nom parmi trois propositions.</p>
+          </article>
+          <article class="home-step">
+            <span class="step-num">3</span>
+            <h3>Aide-toi des indices</h3>
+            <p>En cas d'erreur, la montgolfière tangue doucement et un indice géographique t'aide à trouver.</p>
+          </article>
+          <article class="home-step">
+            <span class="step-num">4</span>
+            <h3>Gagne ton tampon</h3>
+            <p>La vraie photo se révèle ! Tu ajoutes un tampon à ton passeport et tu écris un souvenir.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Aperçu de monuments -->
+      <section class="carte home-section" aria-labelledby="titre-galerie">
+        <div class="home-section-head">
+          <div>
+            <p class="surtitre"><span>Escales célèbres</span><span>Aperçu des 40 destinations</span></p>
+            <h2 id="titre-galerie">Quelques monuments qui t'attendent</h2>
+          </div>
+          <a class="btn btn-jouer" href="/jeu">JOUER MAINTENANT</a>
+        </div>
+        <div class="home-landmarks" id="galerie-monuments" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="pied home-footer">
+      <p><strong>Le Passeport des Mille Mondes</strong> — Jeu éducatif de géographie (40 destinations).</p>
+      <p>Photographies : Wikimedia Commons, sous licences libres (auteur, licence et lien affichés sous chaque photo dans le jeu). Progression enregistrée localement sur votre navigateur.</p>
+    </footer>
+  </div>
+
+  <script type="module" src="/js/accueil.js"></script>
+</body>
+</html>

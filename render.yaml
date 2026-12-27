@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: passeport-des-mille-mondes
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/sante
+    envVars:
+      - key: NODE_ENV
+        value: production
